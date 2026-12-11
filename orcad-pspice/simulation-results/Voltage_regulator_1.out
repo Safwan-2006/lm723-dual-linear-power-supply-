@@ -1,0 +1,396 @@
+
+**** 03/15/26 13:14:39 **** PSpice 25.1.0 (28 January 2026) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-Voltage_regulator_1"  [ c:\users\moham\appdata\roaming\spb_data\cdssetup\workspace\projects\voltage_regulato
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "Voltage_regulator_1.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\Users\moham\AppData\Roaming\SPB_Data\cdssetup\OrCAD_PSpice\25.1.0\PSpice.ini file:
+.lib "nom.lib" 
+
+*Analysis directives: 
+.DC LIN V_V7 15 25 0.1 
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source VOLTAGE_REGULATOR
+X_U1         N00749 N00777 N00784 N01198 N00966 0 N00878 N00698 N00575 N00575
++  N00942 LM723C
+X_Q1         N00575 N00698 N00749 awb2n3055 PARAMS:                            
++                 
+R_R1         N00749 N00777  0.56  
+R_R2         N00784 N00777  15.17K  
+R_R3         N00784 0  10k  
+R_R4         0 N00878  1Meg  
+R_R5         N01413 N01198  1k  
+R_R6         N01422 N01198  47k  
+C_C1         0 N00942  100pF  
+X_R7         N00966 N01413 0 POT PARAMS: SET=0 VALUE=5k
+X_R8         0 N01422 N00966 POT PARAMS: SET=0 VALUE=5k
+X_D1         N03848 N00575 awb1n4007 PARAMS:                
+X_D2         N04234 N00575 awb1n4007 PARAMS:                
+C_C2         0 N00575  3300uF  
+V_V2         N04402 0  AC 1
++SIN 0 311 50 0 0 0
+X_TX2         N04402 0 N04234 0 N03848 XFRM_NONLIN/CT-SEC PARAMS: 
++  LP_TURNS=2200 LS1_TURNS=250 LS2_TURNS=250 COUPLING=.99 RP_VALUE=0.5
++  RS_VALUE=0.5
+V_V4         N25484 0  AC 1
++SIN 0 311.12 50 0 0 0
+X_TX3         N25484 0 N08763 0 N08767 XFRM_NONLIN/CT-SEC PARAMS: 
++  LP_TURNS=2200 LS1_TURNS=250 LS2_TURNS=250 COUPLING=.99 RP_VALUE=0.5
++  RS_VALUE=0.5
+C_C3         N05680 0  .22uF  
+C_C4         0 N05666  .22uF  
+C_C5         0 N05848  0.1uf  
+C_C6         N05852 0  0.1uF  
+C_C7         N05666 0  2200uF  
+C_C9         0 N05680  2200uF  
+X_U2         N05666 N05848 0 LM7815C
+X_U3         N05680 N05852 0 LM7915C
+X_D9         N05680 N08763 awbby255 PARAMS:                
+X_D10         N08763 N05666 awbby255 PARAMS:                
+X_D11         N05680 N08767 awbby255 PARAMS:                
+X_D12         N08767 N05666 awbby255 PARAMS:                
+C_C10         N15664 N23916  100pF  
+X_U4         N15550 N15550 N15664 N16164 N15720 0 N15712 N15636 N15492 N15492
++  N23916 LM723C
+R_R16         0 N15712  1Meg  
+R_R10         N15664 N15550  15k  
+R_R11         N15664 0  10k  
+R_R12         N16164 N15720  1k  
+R_R9         N15550 N15550  0.56  
+X_R14         0 N23371 N23371 POT PARAMS: SET=1 VALUE=1K
+X_R15         N16164 N16164 N23371 POT PARAMS: SET=1 VALUE=100K
+X_Q2         N15492 N15636 N15550 awb2n3055 PARAMS:                            
++                 
+C_C16         N18039 0  0.1uF  
+C_C11         0 N17583  .22uF  
+C_C13         0 N17615  0.1uf  
+C_C15         N17735 0  .22uF  
+X_U6         N17735 N18039 0 LM7915C
+X_D15         N17735 N17937 awbby255 PARAMS:                
+X_U5         N17583 N17615 0 LM7815C
+X_D14         N17643 N17583 awbby255 PARAMS:                
+X_TX4         N17817 0 N17643 0 N17937 XFRM_NONLIN/CT-SEC PARAMS: 
++  LP_TURNS=2200 LS1_TURNS=250 LS2_TURNS=250 COUPLING=.99 RP_VALUE=0.5
++  RS_VALUE=0.5
+X_D13         N17735 N17643 awbby255 PARAMS:                
+V_V5         N17817 0  AC 1
++SIN 0 311 50 0 0 0
+X_D16         N17937 N17583 awbby255 PARAMS:                
+C_C12         N17583 0  2200uF  
+C_C14         0 N17735  2200uF  
+X_D19         0 N28258 awbby255 PARAMS:                
+X_D20         N28258 N15492 awbby255 PARAMS:                
+X_D18         N28094 N15492 awbby255 PARAMS:                
+X_TX5         N28144 0 N28094 0 N28258 XFRM_NONLIN/CT-SEC PARAMS: 
++  LP_TURNS=2200 LS1_TURNS=250 LS2_TURNS=250 COUPLING=.99 RP_VALUE=0.5
++  RS_VALUE=0.5
+V_V6         N28144 0  AC 1
++SIN 0 311.12 50 0 0 0
+X_D17         0 N28094 awbby255 PARAMS:                
+R_R24         0 N31564  1Meg  
+C_C18         N31394 N312844  100pF  
+R_R19         N31394 0  10k  
+R_R17         N31188 N31200  0.56  
+R_R18         N31394 N31200  6.78k  
+X_Q3         N31118 N31316 N31188 awb2n3055 PARAMS:                            
++                 
+X_U7         N31188 N31200 N31394 N32143 N32143 0 N31564 N31316 N31118 N31118
++  N312844 LM723C
+V_V7         N31118 0 0Vdc
+
+**** RESUMING Voltage_regulator_1.cir ****
+.END
+
+**** 03/15/26 13:14:39 **** PSpice 25.1.0 (28 January 2026) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-Voltage_regulator_1"  [ c:\users\moham\appdata\roaming\spb_data\cdssetup\workspace\projects\voltage_regulato
+
+
+ ****     Diode MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_D1.model22    X_D2.model22    X_D9.model22    X_D10.model22   
+          IS  149.000000E-09  149.000000E-09  205.400000E-15  205.400000E-15 
+           N    2.21            2.21            1.084           1.084        
+          BV    1.100000E+03    1.100000E+03    1.400000E+03    1.400000E+03 
+         IBV    1               1                .011            .011        
+          RS     .03             .03             .01081          .01081      
+          TT    1.440000E-06    1.440000E-06    6.543000E-06    6.543000E-06 
+         CJO   23.130000E-12   23.130000E-12   68.260000E-12   68.260000E-12 
+          VJ     .5              .5              .6219           .6219       
+           M     .421            .421            .4451           .4451       
+          EG    1.11            1.11            1.11            1.11         
+
+
+               X_D11.model22   X_D12.model22   X_D15.model22   X_D14.model22   
+          IS  205.400000E-15  205.400000E-15  205.400000E-15  205.400000E-15 
+           N    1.084           1.084           1.084           1.084        
+          BV    1.400000E+03    1.400000E+03    1.400000E+03    1.400000E+03 
+         IBV     .011            .011            .011            .011        
+          RS     .01081          .01081          .01081          .01081      
+          TT    6.543000E-06    6.543000E-06    6.543000E-06    6.543000E-06 
+         CJO   68.260000E-12   68.260000E-12   68.260000E-12   68.260000E-12 
+          VJ     .6219           .6219           .6219           .6219       
+           M     .4451           .4451           .4451           .4451       
+          EG    1.11            1.11            1.11            1.11         
+
+
+               X_D13.model22   X_D16.model22   X_D19.model22   X_D20.model22   
+          IS  205.400000E-15  205.400000E-15  205.400000E-15  205.400000E-15 
+           N    1.084           1.084           1.084           1.084        
+          BV    1.400000E+03    1.400000E+03    1.400000E+03    1.400000E+03 
+         IBV     .011            .011            .011            .011        
+          RS     .01081          .01081          .01081          .01081      
+          TT    6.543000E-06    6.543000E-06    6.543000E-06    6.543000E-06 
+         CJO   68.260000E-12   68.260000E-12   68.260000E-12   68.260000E-12 
+          VJ     .6219           .6219           .6219           .6219       
+           M     .4451           .4451           .4451           .4451       
+          EG    1.11            1.11            1.11            1.11         
+
+
+               X_D18.model22   X_D17.model22   X_U1.x1.Dz      X_U2.x1.Dlim    
+          IS  205.400000E-15  205.400000E-15   50.000000E-15   10.000000E-15 
+           N    1.084           1.084                                        
+          BV    1.400000E+03    1.400000E+03    5.79                         
+         IBV     .011            .011          50.000000E-09                 
+          RS     .01081          .01081         4                            
+          TT    6.543000E-06    6.543000E-06                                 
+         CJO   68.260000E-12   68.260000E-12                                 
+          VJ     .6219           .6219                           .7          
+           M     .4451           .4451                                       
+          EG    1.11            1.11                                         
+
+
+               X_U2.x1.Dz      X_U3.x1.Dlim    X_U3.x1.Dz      X_U4.x1.Dz      
+          IS   50.000000E-15   10.000000E-15   50.000000E-15   50.000000E-15 
+          BV    7.11                            7.11            5.79         
+         IBV   50.000000E-09                   50.000000E-09   50.000000E-09 
+          RS    3                               3               4            
+          VJ                     .7                                          
+
+
+               X_U6.x1.Dlim    X_U6.x1.Dz      X_U5.x1.Dlim    X_U5.x1.Dz      
+          IS   10.000000E-15   50.000000E-15   10.000000E-15   50.000000E-15 
+          BV                    7.11                            7.11         
+         IBV                   50.000000E-09                   50.000000E-09 
+          RS                    3                               3            
+          VJ     .7                              .7                          
+
+
+               X_U7.x1.Dz      
+          IS   50.000000E-15 
+          BV    5.79         
+         IBV   50.000000E-09 
+          RS    4            
+
+
+**** 03/15/26 13:14:39 **** PSpice 25.1.0 (28 January 2026) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-Voltage_regulator_1"  [ c:\users\moham\appdata\roaming\spb_data\cdssetup\workspace\projects\voltage_regulato
+
+
+ ****     BJT MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_Q1.model4     X_Q2.model4     X_Q3.model4     X_U1.x1.Npn1    
+               NPN             NPN             NPN             NPN             
+       LEVEL    1               1               1               1            
+          IS   10.300000E-12   10.300000E-12   10.300000E-12   10.000000E-15 
+          EG    1.11            1.11            1.11                         
+          BF  120             120             120              55            
+          NF    1.02167         1.02167         1.02167         1            
+         VAF   50              50              50                            
+         IKF    3               3               3                            
+         ISE  500.000000E-12  500.000000E-12  500.000000E-12                 
+          NE    2               2               2                            
+          BR    8.1             8.1             8.1             1            
+          NR    1.02167         1.02167         1.02167         1            
+         VAR  500             500             500                            
+         IKR    1               1               1                            
+         ISS    0               0               0               0            
+          RB    1.8             1.8             1.8                          
+         RBM     .1              .1              .1                          
+         IRB     .08             .08             .08                         
+          RE    5.000000E-03    5.000000E-03    5.000000E-03    0            
+          RC     .05             .05             .05            0            
+         CJE  711.000000E-12  711.000000E-12  711.000000E-12    0            
+         VJE     .53             .53             .53             .75         
+         MJE     .53             .53             .53                         
+         CJC  650.000000E-12  650.000000E-12  650.000000E-12    0            
+         VJC     .58             .58             .58             .75         
+         MJC     .4              .4              .4              .33         
+        XCJC     .5              .5              .5             1            
+         CJS    0               0               0               0            
+         VJS     .7              .7              .7              .75         
+         MJS     .5              .5              .5                          
+          TF   20.000000E-09   20.000000E-09   20.000000E-09                 
+         XTF    5               5               5                            
+         VTF   10              10              10                            
+         ITF   10              10              10                            
+          TR  400.000000E-09  400.000000E-09  400.000000E-09                 
+         XTB    2.1             2.1             2.1                          
+          KF    0               0               0               0            
+          AF    1               1               1               1            
+          CN    2.42            2.42            2.42            2.42         
+           D     .87             .87             .87             .87         
+
+
+               X_U2.x1.Npn1    X_U3.x1.Npn1    X_U3.x1.Pnp1    X_U4.x1.Npn1    
+               NPN             NPN             PNP             NPN             
+       LEVEL    1               1               1               1            
+          IS   10.000000E-15   10.000000E-15   10.000000E-15   10.000000E-15 
+          BF   50              50             250              55            
+          NF    1               1               1               1            
+          BR    1               1               1               1            
+          NR    1               1               1               1            
+         ISS    0               0               0               0            
+          RE    0               0               0               0            
+          RC    0               0               0               0            
+         CJE    0               0               0               0            
+         VJE     .75             .75             .75             .75         
+         CJC    0               0               0               0            
+         VJC     .75             .75             .75             .75         
+         MJC     .33             .33             .33             .33         
+        XCJC    1               1               1               1            
+         CJS    0               0               0               0            
+         VJS     .75             .75             .75             .75         
+          KF    0               0               0               0            
+          AF    1               1               1               1            
+          CN    2.42            2.42            2.2             2.42         
+           D     .87             .87             .52             .87         
+
+
+               X_U6.x1.Npn1    X_U6.x1.Pnp1    X_U5.x1.Npn1    X_U7.x1.Npn1    
+               NPN             PNP             NPN             NPN             
+       LEVEL    1               1               1               1            
+          IS   10.000000E-15   10.000000E-15   10.000000E-15   10.000000E-15 
+          BF   50             250              50              55            
+          NF    1               1               1               1            
+          BR    1               1               1               1            
+          NR    1               1               1               1            
+         ISS    0               0               0               0            
+          RE    0               0               0               0            
+          RC    0               0               0               0            
+         CJE    0               0               0               0            
+         VJE     .75             .75             .75             .75         
+         CJC    0               0               0               0            
+         VJC     .75             .75             .75             .75         
+         MJC     .33             .33             .33             .33         
+        XCJC    1               1               1               1            
+         CJS    0               0               0               0            
+         VJS     .75             .75             .75             .75         
+          KF    0               0               0               0            
+          AF    1               1               1               1            
+          CN    2.42            2.2             2.42            2.42         
+           D     .87             .52             .87             .87         
+
+
+**** 03/15/26 13:14:39 **** PSpice 25.1.0 (28 January 2026) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-Voltage_regulator_1"  [ c:\users\moham\appdata\roaming\spb_data\cdssetup\workspace\projects\voltage_regulato
+
+
+ ****     Resistor MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U3.x1.Rbg1    X_U6.x1.Rbg1    
+           R    1               1            
+         TC1 -950.000000E-09 -950.000000E-09 
+         TC2 -653.000000E-09 -653.000000E-09 
+
+
+**** 03/15/26 13:14:39 **** PSpice 25.1.0 (28 January 2026) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-Voltage_regulator_1"  [ c:\users\moham\appdata\roaming\spb_data\cdssetup\workspace\projects\voltage_regulato
+
+
+ ****     Ferromagnetic Core MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               TN33_20_11_2P90 
+       LEVEL    2            
+        AREA     .65         
+        PATH    8            
+          MS    1.289600E+06 
+           A    2.712800E+03 
+           C     .25001      
+           K    1.555100E+03 
+
+
+**** 03/15/26 13:14:39 **** PSpice 25.1.0 (28 January 2026) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-Voltage_regulator_1"  [ c:\users\moham\appdata\roaming\spb_data\cdssetup\workspace\projects\voltage_regulato
+
+
+ ****     Voltage Controlled Switch MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U2.x1.Sbg1    X_U3.x1.Sbg1    X_U6.x1.Sbg1    X_U5.x1.Sbg1    
+         RON    1               1               1               1            
+        ROFF    1.000000E+06    1.000000E+06    1.000000E+06    1.000000E+06 
+         VON    3.7             3.7             3.7             3.7          
+        VOFF    3               3               3               3            
+
+
+
+          JOB CONCLUDED
+
+**** 03/15/26 13:14:39 **** PSpice 25.1.0 (28 January 2026) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-Voltage_regulator_1"  [ c:\users\moham\appdata\roaming\spb_data\cdssetup\workspace\projects\voltage_regulato
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+  Total job time (using Solver 1)   =         .11
+
