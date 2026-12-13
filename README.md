@@ -89,7 +89,7 @@ All exported transient simulation plots are stored in the [`results/`](results/)
   <img src="hardware/01-variable-psu-0-18v-lm723-raw.png" alt="Variable Linear PSU (0–18 V DC, LM723 + 2N3055HV3)" width="300" />
   <img src="hardware/02-constant-psu-18v-raw.png" alt="Constant Linear PSU (18 V DC)" width="300" />
 </p>
-
+---
 ## Project Scope & Author
 
 * **Course:** PCECT403 – Linear Integrated Circuits (Circuit Design & Simulation Phase)
